@@ -1,5 +1,3 @@
-# Reference Page
-
 ## Link and Content
 http://itguru.tistory.com/100 : **about malloc**
 
