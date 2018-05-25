@@ -1,5 +1,7 @@
 ## Link and Content
-http://itguru.tistory.com/100 : **about malloc**
+
+**about malloc**
+http://itguru.tistory.com/100 
 
 https://minwook-shin.github.io/github-docs/ : **about git contributing**
 
@@ -9,4 +11,4 @@ http://wnsgp.tistory.com/21 :**fgets**
 
 http://minsone.github.io/git/github-releases-creating-releases : **How to make github release**
 
-https://opensource.guide/ko/code-of-conduct/ **about code_of_conduct
+https://opensource.guide/ko/code-of-conduct/ **about code_of_conduct**
