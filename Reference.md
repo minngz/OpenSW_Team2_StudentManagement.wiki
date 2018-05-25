@@ -8,3 +8,5 @@ http://acholyte.tistory.com/entry/fgets-%ED%95%A8%EC%88%98%EC%97%90%EC%84%9C-%EA
 http://wnsgp.tistory.com/21 :**fgets**
 
 http://minsone.github.io/git/github-releases-creating-releases : **How to make github release**
+
+https://opensource.guide/ko/code-of-conduct/ **about code_of_conduct
