@@ -1,4 +1,5 @@
 Welcome to the OpenSW_Team2_StudentManagement wiki!
+***
 
 
 Program for managing student scores such as grades and assignments, as well as notices and assginments.
