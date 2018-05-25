@@ -1,7 +1,6 @@
 ## Link and Content
 
-**about malloc**
-http://itguru.tistory.com/100 
+**about malloc** - http://itguru.tistory.com/100 
 
 **about git contributing**
 https://minwook-shin.github.io/github-docs/ 
